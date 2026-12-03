@@ -1,1 +1,1 @@
-{"ver": "4.6.2", "apk": "StremioHub.apk", "notes": "zip/gz/ASS titlovi, razlog lošeg titla, AI prevod kad nema srpskog"}
+{"ver": "4.6.2", "apk": "StremioHub.apk", "notes": "Kad srpskog titla nema ili ne valja, Hub sam pokreće AI prevod sa engleskog. Čita i zip, ASS i MicroDVD titlove."}
