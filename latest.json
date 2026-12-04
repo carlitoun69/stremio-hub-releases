@@ -1,1 +1,5 @@
-{"ver": "4.6.4", "apk": "StremioHub.apk", "notes": "pretraga — ABC tastatura, predlozi naslova dok kucaš, naslovi ispod rezultata"}
+{
+ "ver": "4.6.4",
+ "apk": "StremioHub.apk",
+ "notes": "Nova pretraga: tastatura ABC, predlozi naslova dok kucaš (OK odmah otvara), naslovi ispod rezultata. Brojevi su iza tastera 123."
+}
