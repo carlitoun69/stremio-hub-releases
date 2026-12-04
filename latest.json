@@ -1,1 +1,5 @@
-{"ver": "4.6.3", "apk": "StremioHub.apk", "notes": "Filmovi/Serije — red Istraži (platforme, teme) i Žanrovi kao pločice"}
+{
+ "ver": "4.6.3",
+ "apk": "StremioHub.apk",
+ "notes": "Filmovi i Serije su kraći: platforme i teme su pločice u redu „Istraži“, žanrovi u redu „Žanrovi“. OK otvara naslove, Back vraća na pločicu."
+}
