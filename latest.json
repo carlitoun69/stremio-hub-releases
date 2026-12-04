@@ -1,1 +1,5 @@
-{"ver": "4.6.6", "apk": "StremioHub.apk", "notes": "mikrofon na daljinskom otvara Hub pretragu (proba) + poslednji tasteri u Dijagnostici"}
+{
+ "ver": "4.6.6",
+ "apk": "StremioHub.apk",
+ "notes": "Proba: taster mikrofona na daljinskom otvara Hub pretragu i sluša. Dijagnostika pokazuje poslednje pritisnute tastere."
+}
