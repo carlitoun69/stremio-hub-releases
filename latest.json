@@ -1,5 +1,1 @@
-{
- "ver": "4.6.3",
- "apk": "StremioHub.apk",
- "notes": "Filmovi i Serije su kraći: platforme i teme su pločice u redu „Istraži“, žanrovi u redu „Žanrovi“. OK otvara naslove, Back vraća na pločicu."
-}
+{"ver": "4.6.4", "apk": "StremioHub.apk", "notes": "pretraga — ABC tastatura, predlozi naslova dok kucaš, naslovi ispod rezultata"}
