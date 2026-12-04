@@ -1,1 +1,5 @@
-{"ver": "4.6.5", "apk": "StremioHub.apk", "notes": "pretraga — poznat naslov ispred nepoznatih istoimenih, 2 strane, naslovi ostaju dok kucaš"}
+{
+ "ver": "4.6.5",
+ "apk": "StremioHub.apk",
+ "notes": "Pretraga: poznat naslov ide ispred nepoznatih istoimenih (clay → Clayface), predlozi bez duplih naziva."
+}
