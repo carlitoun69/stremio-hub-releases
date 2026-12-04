@@ -1,5 +1,1 @@
-{
- "ver": "4.6.6",
- "apk": "StremioHub.apk",
- "notes": "Proba: taster mikrofona na daljinskom otvara Hub pretragu i sluša. Dijagnostika pokazuje poslednje pritisnute tastere."
-}
+{"ver": "4.6.7", "apk": "StremioHub.apk", "notes": "AI prevod i bez engleskog titla u fajlu, Popuni ekran samo za tekući film, Više: AI prevod na vrhu"}
