@@ -1,5 +1,1 @@
-{
- "ver": "4.6.5",
- "apk": "StremioHub.apk",
- "notes": "Pretraga: poznat naslov ide ispred nepoznatih istoimenih (clay → Clayface), predlozi bez duplih naziva."
-}
+{"ver": "4.6.6", "apk": "StremioHub.apk", "notes": "mikrofon na daljinskom otvara Hub pretragu (proba) + poslednji tasteri u Dijagnostici"}
