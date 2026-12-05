@@ -1,5 +1,1 @@
-{
- "ver": "4.6.8",
- "apk": "StremioHub.apk",
- "notes": "Titlovi.com: više srpskih i hrvatskih titlova (npr. nove epizode Simpsona). Ako postoji samo bioskopski snimak, Hub pita pre puštanja."
-}
+{"ver": "4.6.9", "apk": "StremioHub.apk", "notes": "bez lažnih znački kad su izvori za drugi film ili samo CAM"}
