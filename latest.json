@@ -1,1 +1,5 @@
-{"ver": "4.6.9", "apk": "StremioHub.apk", "notes": "bez lažnih znački kad su izvori za drugi film ili samo CAM"}
+{
+ "ver": "4.6.9",
+ "apk": "StremioHub.apk",
+ "notes": "Kad su izvori za drugi film ili samo bioskopski snimak, veliki prikaz to kaže umesto 1080p i srpski titl."
+}
