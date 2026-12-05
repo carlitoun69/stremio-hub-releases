@@ -1,5 +1,1 @@
-{
- "ver": "4.6.7",
- "apk": "StremioHub.apk",
- "notes": "AI prevod kreće sam i kad fajl nema engleski titl (posle minuta, uz poruku). Popuni ekran važi samo za film koji gledaš. U Više je AI prevod na vrhu."
-}
+{"ver": "4.6.8", "apk": "StremioHub.apk", "notes": "titlovi.com, lažni titl prepoznat, samo CAM se ne pušta sam"}
