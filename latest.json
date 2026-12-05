@@ -1,1 +1,5 @@
-{"ver": "4.6.8", "apk": "StremioHub.apk", "notes": "titlovi.com, lažni titl prepoznat, samo CAM se ne pušta sam"}
+{
+ "ver": "4.6.8",
+ "apk": "StremioHub.apk",
+ "notes": "Titlovi.com: više srpskih i hrvatskih titlova (npr. nove epizode Simpsona). Ako postoji samo bioskopski snimak, Hub pita pre puštanja."
+}
