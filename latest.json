@@ -1,5 +1,1 @@
-{
- "ver": "4.7.0",
- "apk": "StremioHub.apk",
- "notes": "Titl iz prve: Hub bira snimak istog izdanja kao srpski titl, ispravlja brzinu titla unapred i proverava titl pre filma. Dijagnostika broji koliko je titlova bilo tačno iz prve."
-}
+{"ver": "4.7.1", "apk": "StremioHub.apk", "notes": "AI kad domaći ne prođe, nepotpun titl, titlovi.com osigurač, zvuk na 24 Hz, semafor servisa"}
