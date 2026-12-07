@@ -1,5 +1,1 @@
-{
- "ver": "4.7.2",
- "apk": "StremioHub.apk",
- "notes": "Brže puštanje kad postoji tačan titl za fajl; dobar titl tihog filma se više ne odbacuje."
-}
+{"ver": "4.7.3", "apk": "StremioHub.apk", "notes": "priprema poredi sve srpske titlove, izbor provere se ne poništava"}
