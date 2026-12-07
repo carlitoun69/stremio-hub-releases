@@ -1,1 +1,5 @@
-{"ver": "4.7.0", "apk": "StremioHub.apk", "notes": "titl iz prve — snimak po izdanju titla, fps titla, provera i tačnog, brojač"}
+{
+ "ver": "4.7.0",
+ "apk": "StremioHub.apk",
+ "notes": "Titl iz prve: Hub bira snimak istog izdanja kao srpski titl, ispravlja brzinu titla unapred i proverava titl pre filma. Dijagnostika broji koliko je titlova bilo tačno iz prve."
+}
