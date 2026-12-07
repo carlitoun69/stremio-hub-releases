@@ -1,1 +1,5 @@
-{"ver": "4.7.1", "apk": "StremioHub.apk", "notes": "AI kad domaći ne prođe, nepotpun titl, titlovi.com osigurač, zvuk na 24 Hz, semafor servisa"}
+{
+ "ver": "4.7.1",
+ "apk": "StremioHub.apk",
+ "notes": "AI prevod kad nijedan srpski titl ne valja (ne kad je srpski u fajlu), nepotpuni titlovi se odbacuju, podešavanje zvuka na 24 Hz, semafor servisa u Dijagnostici."
+}
