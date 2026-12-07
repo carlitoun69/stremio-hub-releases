@@ -1,1 +1,5 @@
-{"ver": "4.7.2", "apk": "StremioHub.apk", "notes": "ispravka (komentar progutao liniju)"}
+{
+ "ver": "4.7.2",
+ "apk": "StremioHub.apk",
+ "notes": "Brže puštanje kad postoji tačan titl za fajl; dobar titl tihog filma se više ne odbacuje."
+}
