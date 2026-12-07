@@ -1,1 +1,5 @@
-{"ver": "4.7.3", "apk": "StremioHub.apk", "notes": "priprema poredi sve srpske titlove, izbor provere se ne poništava"}
+{
+ "ver": "4.7.3",
+ "apk": "StremioHub.apk",
+ "notes": "Pre filma Hub poredi sve srpske titlove i bira onaj koji se zaista poklapa, ne prvi po redu. Priprema može trajati do ~45 s."
+}
