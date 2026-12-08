@@ -1,1 +1,5 @@
-{"ver": "4.7.5", "apk": "StremioHub.apk", "notes": "istekao RD — TorBox kopija ostaje, neispravan debrid se preskače i film se pušta preko drugog"}
+{
+ "ver": "4.7.5",
+ "apk": "StremioHub.apk",
+ "notes": "Kad Real-Debrid ili TorBox ne radi (istekla pretplata), Hub preskače njegove izvore i pušta isti film preko drugog."
+}
