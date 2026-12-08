@@ -1,1 +1,5 @@
-{"ver": "4.7.4", "apk": "StremioHub.apk", "notes": "verzija i zapis (glasanje titlova, zajednička ocena, priprema do 60 s)"}
+{
+ "ver": "4.7.4",
+ "apk": "StremioHub.apk",
+ "notes": "Pre filma Hub poredi titlove međusobno i sabira sve provere (engleski iz filma, govor, slaganje titlova), pa bira pravi srpski. Kad nije siguran, priprema traje do minut. Plavo dugme radi kao i pre."
+}
