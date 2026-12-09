@@ -1,1 +1,5 @@
-{"ver": "4.7.7", "apk": "StremioHub.apk", "notes": "ćirilični titl (1251) čitljiv i u latinici, OpenSubtitles engleski i kad Sync nema tačan"}
+{
+ "ver": "4.7.7",
+ "apk": "StremioHub.apk",
+ "notes": "Ćirilični titlovi se više ne prikazuju kao čudna slova, nego latinicom. Bolje traženje engleskog titla za proveru."
+}
