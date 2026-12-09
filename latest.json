@@ -1,5 +1,1 @@
-{
- "ver": "4.7.6",
- "apk": "StremioHub.apk",
- "notes": "„Odgledano“ više ne vraća film u Nastavi. Za YIFY i slične fajlove Hub uzima engleski titl za taj fajl kao vodič i bira srpski bez dugog slušanja. Priprema ne traje minut kad nema svrhe."
-}
+{"ver": "4.7.7", "apk": "StremioHub.apk", "notes": "ćirilični titl (1251) čitljiv i u latinici, OpenSubtitles engleski i kad Sync nema tačan"}
