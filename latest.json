@@ -1,1 +1,5 @@
-{"ver": "4.7.8", "apk": "StremioHub.apk", "notes": "zapamćen usklađen titl se ne prepisuje (bez lažne poruke Titl možda kasni)"}
+{
+ "ver": "4.7.8",
+ "apk": "StremioHub.apk",
+ "notes": "Zapamćen titl više ne izaziva lažnu poruku „Titl možda kasni“."
+}
