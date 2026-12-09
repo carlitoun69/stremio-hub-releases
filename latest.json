@@ -1,1 +1,5 @@
-{"ver": "4.7.6", "apk": "StremioHub.apk", "notes": "Odgledano se pamti, YIFY izdanje, spoljni engleski vodič, kraća priprema bez svrhe, uvodni tekst, plavo od prve replike, parovi titlova"}
+{
+ "ver": "4.7.6",
+ "apk": "StremioHub.apk",
+ "notes": "„Odgledano“ više ne vraća film u Nastavi. Za YIFY i slične fajlove Hub uzima engleski titl za taj fajl kao vodič i bira srpski bez dugog slušanja. Priprema ne traje minut kad nema svrhe."
+}
