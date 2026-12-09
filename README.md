@@ -1,5 +1,5 @@
 # Stremio Hub
 
-Najnovija verzija: **4.7.7** — [StremioHub.apk](StremioHub.apk)
+Najnovija verzija: **4.7.8** — [StremioHub.apk](StremioHub.apk)
 
 Hub se ažurira sam: Podešavanja > Sistem > Nova verzija.
