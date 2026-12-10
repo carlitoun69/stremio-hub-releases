@@ -1,5 +1,1 @@
-{
- "ver": "4.7.8",
- "apk": "StremioHub.apk",
- "notes": "Zapamćen titl više ne izaziva lažnu poruku „Titl možda kasni“."
-}
+{"ver": "4.7.9", "apk": "StremioHub.apk", "notes": "oznaka brzine titla se proverava (ne za isto izdanje), izdanje u meniju Titl, bez duplog slova"}
