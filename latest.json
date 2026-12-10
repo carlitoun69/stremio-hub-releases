@@ -1,1 +1,5 @@
-{"ver": "4.7.9", "apk": "StremioHub.apk", "notes": "oznaka brzine titla se proverava (ne za isto izdanje), izdanje u meniju Titl, bez duplog slova"}
+{
+ "ver": "4.7.9",
+ "apk": "StremioHub.apk",
+ "notes": "Titl pravljen za tvoj fajl se više ne kvari pogrešnom oznakom brzine sa sajta. Meni Titl pokazuje izdanje i brzinu. Nema više duplih slova u pretrazi."
+}
