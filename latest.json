@@ -1,5 +1,1 @@
-{
- "ver": "4.8.0",
- "apk": "StremioHub.apk",
- "notes": "Titl: Hub odbacuje nepotpune titlove (npr. samo pola filma), sklanja reklame iz titla i ispravlja titl za dužu verziju filma po delovima. Svaka nova verzija sad prolazi ispit na pravim slučajevima."
-}
+{"ver": "4.8.1", "apk": "StremioHub.apk", "notes": "žanr Misterija za filmove i serije"}
