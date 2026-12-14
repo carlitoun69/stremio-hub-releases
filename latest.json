@@ -1,1 +1,1 @@
-{"ver": "4.8.2", "apk": "StremioHub.apk", "notes": "dupli OK ne preskače pripremu ni proveru slike, priprema u izveštaju i pri nastavljanju, dugme do scene posle špice po titlu"}
+{"ver": "4.8.2", "apk": "StremioHub.apk", "notes": "Dupli OK više ne preskače pripremu titla ni proveru slike (bez skoka na 20. minut). Dugme Preskoči do scene posle špice samo od sebe, tačno po titlu."}
