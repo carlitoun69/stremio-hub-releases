@@ -1,1 +1,5 @@
-{"ver": "4.8.9", "apk": "StremioHub.apk", "notes": "Izveštaj šalju svi uređaji (oznaka admin/gost, tv/tablet)"}
+{
+ "ver": "4.8.9",
+ "apk": "StremioHub.apk",
+ "notes": "Izveštaj posle filma šalju svi uređaji (TV i tablet) da asistent vidi tačno šta se desilo. Bez ključeva i tokena."
+}
