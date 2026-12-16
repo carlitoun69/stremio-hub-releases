@@ -1,1 +1,5 @@
-{"ver": "4.9.1", "apk": "StremioHub.apk", "notes": "strani film — izvor sa originalnim zvukom ispred sinhronizacija"}
+{
+ "ver": "4.9.1",
+ "apk": "StremioHub.apk",
+ "notes": "Strani film: prvo se pušta izdanje sa originalnim zvukom, sinhronizacije idu iza. Zavesa se podiže tek kad je prava slika sa početka (bez bljeska 20. minuta)."
+}
