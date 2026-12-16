@@ -1,5 +1,1 @@
-{
- "ver": "4.9.0",
- "apk": "StremioHub.apk",
- "notes": "Zavesa se podiže tek kad je na ekranu prava slika sa početka filma (bez bljeska 20. minuta). Greška boxa pri pokretanju više ne preskače dobar izvor."
-}
+{"ver": "4.9.1", "apk": "StremioHub.apk", "notes": "strani film — izvor sa originalnim zvukom ispred sinhronizacija"}
