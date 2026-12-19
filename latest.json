@@ -1,1 +1,5 @@
-{"ver": "4.9.3", "apk": "StremioHub.apk", "notes": "Za gledanje (lista želja) umesto Čekam za filmove sa snimkom; širi prepoznavanje bioskopskih snimaka"}
+{
+ "ver": "4.9.3",
+ "apk": "StremioHub.apk",
+ "notes": "Za gledanje (lista želja) u brzom meniju i na Početnoj; Čekam samo za film bez snimka; bolje prepoznavanje bioskopskih snimaka (Doomsday)."
+}
