@@ -1,1 +1,5 @@
-{"ver": "4.9.4", "apk": "StremioHub.apk", "notes": "ocena prevoda u pripremi (tekst + zapamćen izbor) — raniji ručni izbor ne sme da ga odbaci vodič"}
+{
+ "ver": "4.9.4",
+ "apk": "StremioHub.apk",
+ "notes": "Bolji izbor prevoda u pripremi: tvoj raniji ručni izbor titla ne odbacuje vodič, loš prevod (bez č/ć/š/ž, neprevedeno) gubi, loš od ranije ide iza."
+}
