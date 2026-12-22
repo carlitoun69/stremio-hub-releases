@@ -1,1 +1,5 @@
-{"ver": "4.9.5", "apk": "StremioHub.apk", "notes": "ugrađen titl bez oznake jezika koristi se kao engleski (Simpsonovi), uz proveru teksta"}
+{
+ "ver": "4.9.5",
+ "apk": "StremioHub.apk",
+ "notes": "Ugrađen titl bez oznake jezika (npr. Simpsonovi) koristi se kao engleski, pa je titl u vremenu od prve sekunde."
+}
