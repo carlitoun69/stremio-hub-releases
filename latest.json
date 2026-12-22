@@ -1,5 +1,1 @@
-{
- "ver": "4.9.4",
- "apk": "StremioHub.apk",
- "notes": "Bolji izbor prevoda u pripremi: tvoj raniji ručni izbor titla ne odbacuje vodič, loš prevod (bez č/ć/š/ž, neprevedeno) gubi, loš od ranije ide iza."
-}
+{"ver": "4.9.5", "apk": "StremioHub.apk", "notes": "ugrađen titl bez oznake jezika koristi se kao engleski (Simpsonovi), uz proveru teksta"}
