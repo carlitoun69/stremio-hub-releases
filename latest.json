@@ -1,1 +1,5 @@
-{"ver": "4.9.6", "apk": "StremioHub.apk", "notes": "brza ponovna provera titla posle promene izvora"}
+{
+ "ver": "4.9.6",
+ "apk": "StremioHub.apk",
+ "notes": "Posle promene izvora Hub brzo (do 25 s) ponovo proveri titl za novi fajl, pa titl ne ostaje nasumičan."
+}
