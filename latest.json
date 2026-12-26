@@ -1,5 +1,1 @@
-{
-  "ver": "4.9.9",
-  "apk": "StremioHub.apk",
-  "notes": "Titlovi: kad su srpski titlovi lažni ili prazni, ne ispadaju više hrvatski i bosanski sa titlovi.com — lista je veća, pa se uvek nađe prvi ispravan."
-}
+{"ver": "4.9.10", "apk": "StremioHub.apk", "notes": "titlovi.com pretraga sa pregledačkim zaglavljima, razlog (greška/pauza/0) u Izveštaju"}
