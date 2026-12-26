@@ -1,5 +1,1 @@
-{
-  "ver": "4.9.8",
-  "apk": "StremioHub.apk",
-  "notes": "Plavo dugme za poravnavanje titla radi brže: prvi rezultat za oko 20 s, a bez uspeha staje posle 2 minuta."
-}
+{"ver": "4.9.9", "apk": "StremioHub.apk", "notes": "lista titlova do 8 (hrvatski sa titlovi.com ne ispada kad su srpski lažni), titlovi.com ponovni pokušaj, izvor titla u Izveštaju"}
