@@ -1,1 +1,5 @@
-{"ver": "4.9.9", "apk": "StremioHub.apk", "notes": "lista titlova do 8 (hrvatski sa titlovi.com ne ispada kad su srpski lažni), titlovi.com ponovni pokušaj, izvor titla u Izveštaju"}
+{
+  "ver": "4.9.9",
+  "apk": "StremioHub.apk",
+  "notes": "Titlovi: kad su srpski titlovi lažni ili prazni, ne ispadaju više hrvatski i bosanski sa titlovi.com — lista je veća, pa se uvek nađe prvi ispravan."
+}
