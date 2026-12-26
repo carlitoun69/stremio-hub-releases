@@ -1,1 +1,5 @@
-{"ver": "4.9.12", "apk": "StremioHub.apk", "notes": "lazni srpski titlovi ne potiskuju titlovi.com (najvise 4 po izvoru, lista 10, titlovi.com garantovan)"}
+{
+ "ver": "4.9.12",
+ "apk": "StremioHub.apk",
+ "notes": "Titlovi: lažni srpski titlovi više ne guraju hrvatske sa titlovi.com iz liste; najviše 4 po izvoru, titlovi.com uvek ulazi."
+}
