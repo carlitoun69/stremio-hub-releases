@@ -1,1 +1,5 @@
-{"ver": "4.9.8", "apk": "StremioHub.apk", "notes": "plavo dugme brže (prva proba 20 s, razmak 10 s, do 120 s)"}
+{
+  "ver": "4.9.8",
+  "apk": "StremioHub.apk",
+  "notes": "Plavo dugme za poravnavanje titla radi brže: prvi rezultat za oko 20 s, a bez uspeha staje posle 2 minuta."
+}
