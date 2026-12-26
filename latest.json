@@ -1,5 +1,1 @@
-{
- "ver": "4.9.11",
- "apk": "StremioHub.apk",
- "notes": "Titlovi: pretraga na titlovi.com ponovo ide kao u verziji koja je radila, uz rezervne načine; Izveštaj piše rezultat svakog pokušaja."
-}
+{"ver": "4.9.12", "apk": "StremioHub.apk", "notes": "lazni srpski titlovi ne potiskuju titlovi.com (najvise 4 po izvoru, lista 10, titlovi.com garantovan)"}
