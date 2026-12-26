@@ -1,1 +1,5 @@
-{"ver": "4.9.10", "apk": "StremioHub.apk", "notes": "titlovi.com pretraga sa pregledačkim zaglavljima, razlog (greška/pauza/0) u Izveštaju"}
+{
+  "ver": "4.9.10",
+  "apk": "StremioHub.apk",
+  "notes": "Titlovi: pretraga na titlovi.com sada ide kao iz pregledača, a Izveštaj piše šta je taj sajt vratio (broj titlova, greška ili pauza)."
+}
