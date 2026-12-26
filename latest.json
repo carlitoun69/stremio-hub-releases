@@ -1,1 +1,5 @@
-{"ver": "4.9.7", "apk": "StremioHub.apk", "notes": "diskretnije dugme za preskakanje, strože široko poravnavanje titla"}
+{
+  "ver": "4.9.7",
+  "apk": "StremioHub.apk",
+  "notes": "Dugme za preskakanje uvoda i sledeću epizodu je manje i diskretnije. Poravnavanje titla ne pomera više titl za minute na slab dokaz."
+}
