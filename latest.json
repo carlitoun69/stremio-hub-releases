@@ -1,5 +1,1 @@
-{
- "ver": "4.9.12",
- "apk": "StremioHub.apk",
- "notes": "Titlovi: lažni srpski titlovi više ne guraju hrvatske sa titlovi.com iz liste; najviše 4 po izvoru, titlovi.com uvek ulazi."
-}
+{"ver": "4.9.13", "apk": "StremioHub.apk", "notes": "plavo dugme staje posle 3 probe zaredom sa pomakom oko 0 (titl tacan), ne muci se do kraja prozora"}
