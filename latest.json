@@ -1,1 +1,5 @@
-{"ver": "4.9.13", "apk": "StremioHub.apk", "notes": "plavo dugme staje posle 3 probe zaredom sa pomakom oko 0 (titl tacan), ne muci se do kraja prozora"}
+{
+ "ver": "4.9.13",
+ "apk": "StremioHub.apk",
+ "notes": "Plavo dugme: kad 3 probe zaredom pokažu da je titl tačan (pomak oko 0), staje odmah umesto da sluša do kraja."
+}
