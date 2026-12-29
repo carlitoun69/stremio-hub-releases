@@ -1,5 +1,1 @@
-{
- "ver": "4.9.13",
- "apk": "StremioHub.apk",
- "notes": "Plavo dugme: kad 3 probe zaredom pokažu da je titl tačan (pomak oko 0), staje odmah umesto da sluša do kraja."
-}
+{"ver": "4.9.14", "apk": "StremioHub.apk", "notes": "spojene epizode (S03E01E02) idu na kraj liste izvora, bez prednosti zbog tacnog titla; izuzetak originalna dupla ili jedina opcija"}
