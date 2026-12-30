@@ -1,5 +1,1 @@
-{
-  "ver": "4.9.17",
-  "apk": "StremioHub.apk",
-  "notes": "Lista Za gledanje u Filmovi i Serije vise ne prikazuje odgledane, kao i na Pocetnoj."
-}
+{"ver": "4.9.18", "apk": "StremioHub.apk", "notes": "HC/hardsub izvori na kraj, odbačen titl važi samo za taj fajl (loš tek na 2 fajla)"}
