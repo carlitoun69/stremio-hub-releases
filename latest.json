@@ -1,1 +1,5 @@
-{"ver": "4.9.17", "apk": "StremioHub.apk", "notes": "red Za gledanje u Filmovi/Serije izbacuje odgledane kao i na Pocetnoj"}
+{
+  "ver": "4.9.17",
+  "apk": "StremioHub.apk",
+  "notes": "Lista Za gledanje u Filmovi i Serije vise ne prikazuje odgledane, kao i na Pocetnoj."
+}
