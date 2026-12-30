@@ -1,1 +1,5 @@
-{"ver": "4.9.18", "apk": "StremioHub.apk", "notes": "HC/hardsub izvori na kraj, odbačen titl važi samo za taj fajl (loš tek na 2 fajla)"}
+{
+  "ver": "4.9.18",
+  "apk": "StremioHub.apk",
+  "notes": "Izvori sa utisnutim titlom (HC/hardsub) idu na kraj liste. Titl koji ne valja na jednom izvoru se na novom izvoru proverava ponovo, a trajno se pamti kao los tek kad padne na dva razlicita fajla."
+}
