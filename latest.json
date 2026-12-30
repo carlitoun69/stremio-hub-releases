@@ -1,5 +1,1 @@
-{
-  "ver": "4.9.15",
-  "apk": "StremioHub.apk",
-  "notes": "Izvestaj: kratak zastoj odmah posle premotavanja se ne racuna kao zastoj. Plavo dugme: slabe probe ne prekidaju niz 'titl je tacan', pa staje ranije."
-}
+{"ver": "4.9.16", "apk": "StremioHub.apk", "notes": "gornja traka kao Google TV (pilula klizi ispod aktivnog taba, fokus = svetla pilula), sadrzaj se kratko pojavi pri promeni taba; 4.9.15 sacuvana kao dobra verzija"}
