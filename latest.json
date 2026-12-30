@@ -1,5 +1,1 @@
-{
-  "ver": "4.9.14",
-  "apk": "StremioHub.apk",
-  "notes": "Spojene epizode (npr. S03E01E02 u jednom fajlu) idu na kraj liste izvora i ne dobijaju prednost zbog tacnog titla, osim kad je epizoda originalno dupla ili nema drugog izvora."
-}
+{"ver": "4.9.15", "apk": "StremioHub.apk", "notes": "zastoj posle premotavanja se ne racuna kao zastoj; slaba proba plavog dugmeta ne poništava niz 'pomak oko 0'"}
