@@ -1,1 +1,5 @@
-{"ver": "4.9.16", "apk": "StremioHub.apk", "notes": "gornja traka kao Google TV (pilula klizi ispod aktivnog taba, fokus = svetla pilula), sadrzaj se kratko pojavi pri promeni taba; 4.9.15 sacuvana kao dobra verzija"}
+{
+  "ver": "4.9.16",
+  "apk": "StremioHub.apk",
+  "notes": "Nova gornja traka kao Google TV: svetla pilula klizi ispod izabranog taba, sadrzaj se kratko pojavi pri promeni taba."
+}
