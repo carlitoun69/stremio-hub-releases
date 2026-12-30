@@ -1,1 +1,5 @@
-{"ver": "4.9.15", "apk": "StremioHub.apk", "notes": "zastoj posle premotavanja se ne racuna kao zastoj; slaba proba plavog dugmeta ne poništava niz 'pomak oko 0'"}
+{
+  "ver": "4.9.15",
+  "apk": "StremioHub.apk",
+  "notes": "Izvestaj: kratak zastoj odmah posle premotavanja se ne racuna kao zastoj. Plavo dugme: slabe probe ne prekidaju niz 'titl je tacan', pa staje ranije."
+}
